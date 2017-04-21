@@ -1,0 +1,2 @@
+Requests
+- Is it possible to get a binary release of this project, for users who are unable to build this themselves? It would really help get people using it since most won't have the skills to setup the build environment.
