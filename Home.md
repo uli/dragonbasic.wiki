@@ -1,6 +1,6 @@
 Welcome to the dragonbasic wiki!
 
-Known Bugs, issues, or enhancements requests:
+Known Bugs or issues:
 
 - Cannot make strings as local variables.
 
@@ -12,3 +12,4 @@ Known Bugs, issues, or enhancements requests:
 
 - Spaces between function names and parameter lists cause 'Expected token? EOL' errors when the original Dragon Basic allows it. Ie: 'Sub myFunction (myParameter)' vs 'Sub myFunction(myParameter)'. This might be design intent, but at the very least it took a while to figure out that 'Expected token? EOL' was talking about the space.
 
+- The interrupt function 'onVCount' should accept two paramters; The interrupt to fire and the scan line to fire the interrupt on. The documentation confirms this, but the actual 'interrupts.dbc' file only specifies one parameter (the interrupt to fire). The user can't select which scanline to fire on.
