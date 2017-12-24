@@ -6,7 +6,7 @@ Known Bugs or issues:
 
 - 'PlayMusic' command produces a clicking sound when music loop is restarted (Does not exist in original Dragon Basic). Workaround: Replace 'PlayMusic' code from 'sound.f' with the original Dragon Basic code and the clicking sound will only occur on first loop. To further eliminate the initial first loop click sound, paste a copy of the interrupt code immediately after the 'PlayMusic' to bypass the first loop entirely.
 
-- Empty Sub/End Sub produce the error 'mf: MF.cpp:2328: void Parser::codeAsm(const char*, const char*, const char*, const char*, const char*, const char*, const char*): Assertion `!skip_push' failed.'
+- Empty Sub/End Sub blocks produce the error 'mf: MF.cpp:2328: void Parser::codeAsm(const char*, const char*, const char*, const char*, const char*, const char*, const char*): Assertion `!skip_push' failed.'
 
 - Leaving a space between variable name and array index causes unhelpful 'line 1: Unknown token? 1' error. Always says 'line 1' instead of where the error occurs.
 
