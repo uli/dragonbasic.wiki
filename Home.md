@@ -4,7 +4,7 @@ Known Bugs or issues:
 
 - Cannot make strings as local variables.
 
-- 'PlayMusic' command produces a clicking sound when music loop is restarted (Does not exist in original Dragon Basic). Partial workaround: Replace 'PlayMusic' code from 'sound.f' with original Dragon Basic code and clicking sound will only occur on first loop.
+- 'PlayMusic' command produces a clicking sound when music loop is restarted (Does not exist in original Dragon Basic). Workaround: Replace 'PlayMusic' code from 'sound.f' with the original Dragon Basic code and the clicking sound will only occur on first loop. To further eliminate the initial first loop click sound, paste a copy of the interrupt code immediately after the 'PlayMusic' to bypass the first loop entirely.
 
 - Empty Sub/End Sub produce the error 'mf: MF.cpp:2328: void Parser::codeAsm(const char*, const char*, const char*, const char*, const char*, const char*, const char*): Assertion `!skip_push' failed.'
 
