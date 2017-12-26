@@ -2,6 +2,8 @@ Welcome to the dragonbasic wiki!
 
 Known Bugs or issues:
 
+- Checking the condition of a string to be empty (Ie. "") causes MF to generate a segmentation fault.
+
 - Cannot make strings as local variables.
 
 - 'PlayMusic' command produces a clicking sound when music loop is restarted (Does not exist in original Dragon Basic). Workaround: Replace 'PlayMusic' code from 'sound.f' with the original Dragon Basic code and the clicking sound will only occur on first loop. To further eliminate the initial first loop click sound, paste a copy of the interrupt code immediately after the 'PlayMusic' to bypass the first loop entirely.
