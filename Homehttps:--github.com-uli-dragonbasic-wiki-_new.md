@@ -10,6 +10,8 @@ Known Bugs or issues:
 
 - Empty Sub/End Sub blocks produce the error 'mf: MF.cpp:2328: void Parser::codeAsm(const char*, const char*, const char*, const char*, const char*, const char*, const char*): Assertion `!skip_push' failed.'
 
+- Sometimes a Sub/End Sub will produce the error 'mf: MF.cpp:3688: void Parser::parseAll(): Assertion `!currently_naked' failed.' with no real indication as to why. Workaround: Adding a "Log" statement to the method seems to resolve this issue. Might be connected with the empty Sub/End Sub issue in some way.
+
 - Leaving a space between variable name and array index causes unhelpful 'line 1: Unknown token? 1' error. Always says 'line 1' instead of where the error occurs.
 
 - Spaces between function names and parameter lists cause 'Expected token? EOL' errors when the original Dragon Basic allows it. Ie: 'Sub myFunction (myParameter)' vs 'Sub myFunction(myParameter)'. This might be design intent, but at the very least it took a while to figure out that 'Expected token? EOL' was talking about the space.
